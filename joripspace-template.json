@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "slug": "haeson-law",
+  "name": "법률사무소 해선",
+  "version": "1.0.0",
+  "description": "사건을 맡을 변호사가 직접 듣고, 쟁점과 필요한 자료를 짚어 드립니다.",
+  "category": "business",
+  "source_root": ".",
+  "default_ref": "main",
+  "manifest_path": "joripspace-template.json"
+}
