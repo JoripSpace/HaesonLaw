@@ -55,7 +55,7 @@ app.get('*', async c => {
   const path = c.req.path
   if (path === '/admin/login' || path === '/admin/') return c.redirect('/admin')
   if (path.startsWith('/admin') || path.startsWith('/api/admin')) {
-    if (!cmsPages.has(path) && !/^\/admin\/boards\/(practice|people|cases|news|process)$/.test(path)
+    if (!cmsPages.has(path) && !/^\/admin\/boards\/(practice|people|cases|news|process|principles|checklist|questions)$/.test(path)
       && !/^\/admin\/forms\/submissions\/[a-f0-9]{32}$/.test(path)) return c.notFound()
     const actor = await readAdminSession(c)
     if (!actor || actor.username !== previewUser || actor.role !== 'viewer') {
@@ -65,9 +65,10 @@ app.get('*', async c => {
         html`<form method="post" action="/admin"><button class="button full-button" type="submit">체험 관리자로 로그인</button></form>`))
     }
   } else if (!['/', '/site.css', '/app.js', '/hero.webp', '/p0.webp', '/p1.webp', '/p2.webp',
+    '/office.webp', '/practice0.webp', '/practice1.webp', '/practice2.webp',
     '/assets/admin.css', '/assets/admin.js', '/assets/admin-speculation-rules.json', '/assets/quill.js',
     '/api/cms/v1/forms/consultation'].includes(path)
-    && !/^\/api\/cms\/v1\/boards\/(practice|people|cases|news|process)\/posts$/.test(path)) return c.notFound()
+    && !/^\/api\/cms\/v1\/boards\/(practice|people|cases|news|process|principles|checklist|questions)\/posts$/.test(path)) return c.notFound()
   return cms.fetch(c.req.raw, c.env, c.executionCtx)
 })
 

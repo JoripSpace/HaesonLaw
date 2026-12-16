@@ -36,7 +36,7 @@ for(const list of document.querySelectorAll('[data-board]')){
     box.append(image)
    }else if(photos[index])box.append(photos[index])
    box.append(node('small',item.category))
-   const fold=['cases','news'].includes(key)
+   const fold=['cases','news','questions'].includes(key)
    const contents=fold?node('details',''):box
    contents.append(node(fold?'summary':'h3',item.title),node('p',item.excerpt))
    if(fold)box.append(contents)
