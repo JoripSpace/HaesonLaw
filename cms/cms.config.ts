@@ -1,7 +1,7 @@
 export const cmsConfig = {
   id: 'haeson-law',
-  name: 'HAESON · JoripCMS',
-  adminTitle: 'HAESON · JoripCMS',
+  name: 'JORIP LAW · JoripCMS',
+  adminTitle: 'JORIP LAW · JoripCMS',
   adminDescription: '홈페이지 운영 및 콘텐츠 관리',
   adminBaseUrl: 'https://haeson-law.joripspace.run/admin',
   emailDomain: 'haeson-law.joripspace.run',
