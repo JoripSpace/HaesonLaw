@@ -178,3 +178,12 @@ footer{flex-direction:column;align-items:flex-start;padding-bottom:110px}
 .dock .cta{width:100%;padding:14px}
 html{scroll-padding-bottom:78px}
 }
+
+/* 휴대폰 길이 줄이기 */
+@media(max-width:740px){
+#about article{padding:14px 0}
+#practice .items{gap:12px}#practice article:has(img){display:grid;grid-template-columns:112px minmax(0,1fr);grid-template-rows:auto auto 1fr}#practice article:has(img) img{grid-column:1;grid-row:1/4;width:112px;height:100%;aspect-ratio:auto}#practice article:has(img)>small{min-height:0;padding:14px 16px 0}#practice article:has(img) h3{padding:2px 16px 0;margin-bottom:4px;font-size:19px}#practice article:has(img) p{padding:0 16px 16px;line-height:1.6}
+#people .items{gap:12px}#people article:has(img){display:grid;grid-template-columns:128px minmax(0,1fr);grid-template-rows:1fr auto auto 1fr;padding:0;text-align:left}#people article:has(img) img{grid-row:1/5;margin:0;height:100%}#people article:has(img)>small{grid-row:2;grid-column:2;padding:0 18px}#people article:has(img) h3{grid-row:3;grid-column:2;margin:2px 18px 4px;font-size:20px}#people article:has(img) p{grid-row:4;grid-column:2;padding:0 18px;line-height:1.6}
+#process article{padding:14px 0}#process article small{font-size:32px}
+#prepare article{padding:14px 0 14px 36px}#prepare article:before{top:19px}#prepare article:after{top:22px}
+}
